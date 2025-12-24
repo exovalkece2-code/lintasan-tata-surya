@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lintasan Tata Surya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0b1023;
+      color: #f1f1f1;
+    }
+    header {
+      background: linear-gradient(90deg, #1e3c72, #2a5298);
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+      margin: 10px;
+      background: #151a33;
+      border-radius: 10px;
+    }
+    h2 {
+      color: #ffd369;
+    }
+    .rumus {
+      background: #0d132b;
+      padding: 10px;
+      border-left: 4px solid #ffd369;
+      margin: 10px 0;
+    }
+    .animasi {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 300px;
+    }
+    .matahari {
+      width: 50px;
+      height: 50px;
+      background: yellow;
+      border-radius: 50%;
+      position: absolute;
+      box-shadow: 0 0 20px yellow;
+    }
+    .orbit {
+      width: 200px;
+      height: 200px;
+      border: 1px dashed #aaa;
+      border-radius: 50%;
+      position: relative;
+      animation: putar 10s linear infinite;
+    }
+    .planet {
+      width: 20px;
+      height: 20px;
+      background: #4da6ff;
+      border-radius: 50%;
+      position: absolute;
+      top: -10px;
+      left: 90px;
+    }
+    @keyframes putar {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Lintasan Tata Surya</h1>
+  <p>Materi Fisika Astronomi</p>
+</header>
+
+<section>
+  <h2>Pengantar / Apersepsi</h2>
+  <p>
+    Pernahkah kamu bertanya mengapa planet tidak bertabrakan saat mengelilingi Matahari?
+    Setiap planet memiliki lintasan atau orbit tertentu yang diatur oleh hukum fisika.
+    Lintasan inilah yang membuat tata surya tetap stabil hingga sekarang.
+  </p>
+</section>
+
+<section>
+  <h2>Pengertian Lintasan Tata Surya</h2>
+  <p>
+    Lintasan tata surya adalah jalur yang dilalui planet, asteroid, dan benda langit lain
+    saat bergerak mengelilingi Matahari. Bentuk lintasan umumnya berupa elips, dengan
+    Matahari berada di salah satu titik fokusnya.
+  </p>
+</section>
+
+<section>
+  <h2>Rumus yang Berkaitan</h2>
+  <div class="rumus">
+    <b>1. Hukum Kepler I</b><br>
+    Planet bergerak pada lintasan elips dengan Matahari di salah satu fokusnya.
+  </div>
+  <div class="rumus">
+    <b>2. Hukum Kepler III</b><br>
+    T<sup>2</sup> ∝ r<sup>3</sup><br>
+    atau<br>
+    T<sup>2</sup> = k · r<sup>3</sup>
+  </div>
+  <div class="rumus">
+    <b>3. Gaya Gravitasi Newton</b><br>
+    F = G · (m<sub>1</sub> m<sub>2</sub>) / r<sup>2</sup>
+  </div>
+</section>
+
+<section>
+  <h2>Contoh Soal</h2>
+  <p>
+    Sebuah planet mengelilingi Matahari dengan jari-jari orbit rata-rata 4 kali jarak Bumi–Matahari.
+    Tentukan periode orbit planet tersebut!
+  </p>
+  <p><b>Penyelesaian:</b></p>
+  <p>
+    Diketahui: r = 4 AU, periode Bumi T<sub>B</sub> = 1 tahun<br>
+    Menggunakan Hukum Kepler III:
+  </p>
+  <div class="rumus">
+    T<sup>2</sup> = r<sup>3</sup><br>
+    T<sup>2</sup> = 4<sup>3</sup> = 64<br>
+    T = √64 = 8 tahun
+  </div>
+  <p>
+    Jadi, periode orbit planet tersebut adalah <b>8 tahun</b>.
+  </p>
+</section>
+
+<section>
+  <h2>Animasi Lintasan Planet</h2>
+  <p>Animasi sederhana planet yang mengelilingi Matahari:</p>
+  <div class="animasi">
+    <div class="matahari"></div>
+    <div class="orbit">
+      <div class="planet"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 | Website Fisika - Lintasan Tata Surya</p>
+</footer>
+
+</body>
+</html>
